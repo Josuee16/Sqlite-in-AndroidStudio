@@ -44,7 +44,8 @@
             android:inputType="textCapWords"
             android:autofillHints="" />
 
-        <!-- Latitud | Longitud en la misma fila -->
+        <!-- Latitud | Longitud en la misma fila.
+             Son de solo lectura: se llenan con el GPS al tocar Guardar. -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -57,9 +58,13 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:layout_marginEnd="8dp"
+                android:cursorVisible="false"
+                android:focusable="false"
                 android:hint="@string/hint_latitud"
-                android:inputType="numberDecimal|numberSigned"
-                android:autofillHints="" />
+                android:importantForAutofill="no"
+                android:inputType="none"
+                android:longClickable="false"
+                android:maxLines="1" />
 
             <EditText
                 android:id="@+id/etLongitud"
@@ -67,9 +72,13 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:layout_marginStart="8dp"
+                android:cursorVisible="false"
+                android:focusable="false"
                 android:hint="@string/hint_longitud"
-                android:inputType="numberDecimal|numberSigned"
-                android:autofillHints="" />
+                android:importantForAutofill="no"
+                android:inputType="none"
+                android:longClickable="false"
+                android:maxLines="1" />
         </LinearLayout>
 
         <Button

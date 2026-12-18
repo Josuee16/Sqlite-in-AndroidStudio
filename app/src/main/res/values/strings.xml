@@ -11,9 +11,10 @@
     <string name="hint_codigo">Código medidor</string>
     <string name="hint_consumo">Número de consumo del medidor</string>
     <string name="hint_barrio">Barrio</string>
-    <string name="hint_latitud">Latitud</string>
-    <string name="hint_longitud">Longitud</string>
+    <string name="hint_latitud">Latitud (auto)</string>
+    <string name="hint_longitud">Longitud (auto)</string>
     <string name="btn_guardar">Guardar</string>
+    <string name="obteniendo_ubicacion">Obteniendo ubicación…</string>
 
     <!-- Detalle -->
     <string name="titulo_detalle">Detalle de medidores</string>
