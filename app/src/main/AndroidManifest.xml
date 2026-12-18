@@ -23,6 +23,10 @@
         </activity>
 
         <activity
+            android:name=".RegistrarMedidorActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".DetalleMedidoresActivity"
             android:exported="false" />
     </application>

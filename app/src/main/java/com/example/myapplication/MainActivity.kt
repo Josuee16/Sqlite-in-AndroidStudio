@@ -3,7 +3,6 @@ package com.example.myapplication
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
-import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -22,10 +21,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         findViewById<Button>(R.id.btnRegistrar).setOnClickListener {
-            // TODO(integración): cuando se una feature/registrar (Integrante 2), reemplazar por:
-            //  startActivity(Intent(this, RegistrarMedidorActivity::class.java))
-            //  y registrar .RegistrarMedidorActivity en el AndroidManifest.
-            Toast.makeText(this, "Pantalla de registro pendiente de integrar", Toast.LENGTH_SHORT).show()
+            startActivity(Intent(this, RegistrarMedidorActivity::class.java))
         }
 
         findViewById<Button>(R.id.btnVerMediciones).setOnClickListener {
