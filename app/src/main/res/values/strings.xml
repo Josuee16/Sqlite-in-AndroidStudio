@@ -1,3 +1,21 @@
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">Medidores</string>
+
+    <!-- Menú -->
+    <string name="titulo_menu">Control de Medidores</string>
+    <string name="btn_registrar">Registrar medición</string>
+    <string name="btn_ver">Ver mediciones</string>
+
+    <!-- Registrar (los usa el layout del Integrante 2) -->
+    <string name="titulo_registrar">Registrar medidor</string>
+    <string name="hint_codigo">Código medidor</string>
+    <string name="hint_consumo">Número de consumo del medidor</string>
+    <string name="hint_barrio">Barrio</string>
+    <string name="hint_latitud">Latitud</string>
+    <string name="hint_longitud">Longitud</string>
+    <string name="btn_guardar">Guardar</string>
+
+    <!-- Detalle -->
+    <string name="titulo_detalle">Detalle de medidores</string>
+    <string name="lista_vacia">No hay mediciones registradas</string>
 </resources>
